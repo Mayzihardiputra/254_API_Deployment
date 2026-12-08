@@ -19,3 +19,5 @@ Update komik
 Delete komik
 <img width="1906" height="1018" alt="image" src="https://github.com/user-attachments/assets/b960cc80-2c57-4061-9a41-30de70dabdfe" />
 
+dasboard vercel
+<img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/ad6b35d8-e595-4f5f-98af-2ac1623e5896" />
