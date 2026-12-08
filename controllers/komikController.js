@@ -28,7 +28,7 @@ async function getKomikById(req, res) {
 async function createKomik(req, res) {
   const { title, description, author } = req.body;
   try {
-    const newKomik = await getKomikById.Komik.create({
+    const newKomik = await db.Komik.create({
       title,
       description,
       author,
